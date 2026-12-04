@@ -305,6 +305,55 @@ a {
   letter-spacing: -5px;
   color: #efede6;
 }
+.neural-core {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 5px;
+  touch-action: pan-y;
+}
+.neural-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+.neural-monogram {
+  position: relative;
+  z-index: 1;
+  color: #efede6;
+  font: 56px Consolas, monospace;
+  letter-spacing: -5px;
+  text-shadow: 0 2px 18px #17130d, 0 0 25px #ffa71922;
+  pointer-events: none;
+}
+.neural-monogram > span {
+  color: var(--amber);
+  font-size: 1.6em;
+  font-weight: 100;
+  vertical-align: -0.08em;
+  padding: 0 12px;
+}
+.neural-caption {
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #b9a786;
+  font: 7px Consolas, monospace;
+  letter-spacing: 1.25px;
+  pointer-events: none;
+}
+.neural-core:focus-within,
+.neural-core:hover {
+  border-color: #ffa71933;
+}
 .code-mark > span {
   color: var(--amber);
   font-size: 90px;

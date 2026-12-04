@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { projects } from "./projects.js";
+import NeuralCore from "./components/NeuralCore.jsx";
 
 const filters = ["All projects", "AI agents", "Computer vision", "Applied AI"];
 const projectGroups = [
@@ -593,8 +594,7 @@ export default function App() {
                 <span>BUILD / LEARN / REPEAT</span>
               </div>
               <div className="code-mark" aria-hidden="true">
-                <span>{"{"}</span> am <span>{"}"}</span>
-                <div className="code-orbit" />
+                <NeuralCore />
               </div>
               <div className="note-line">
                 <span>01</span>
